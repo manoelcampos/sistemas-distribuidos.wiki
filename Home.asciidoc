@@ -2,3 +2,4 @@
 
 - https://github.com/binhnguyennus/awesome-scalability[Awesome Scalability]
 - https://www.linode.com/docs/tools-reference/tools/load-testing-with-siege/[Load testing with Siege]
+- https://aws.amazon.com/blogs/opensource/sustainability-with-rust/
